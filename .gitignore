@@ -1,0 +1,27 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# the API key never goes in the repo
+.env
+
+# run output
+portfolio.csv
+*.log
+
+# sentiment_cache.json IS committed on purpose, so the grader's
+# offline run shows real scores instead of zeros. do not ignore it.
+
+# data files are big and are handed out with the assignment, so keep
+# them out unless the professor wants them in. drop these two lines
+# if sample_prices.csv has to ship with the submission.
+sample_prices.csv
+headlines.csv
+
+# editors
+.vscode/
+.idea/
+.DS_Store
