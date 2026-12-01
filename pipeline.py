@@ -124,10 +124,17 @@ def run(prices, news, settings, hooks=None, feat=None):
           f"  LLM: {'ON' if s['use_llm'] else 'OFF (offline mode)'}\n")
 
     score_map, sent_rows = pa.score_sentiment(
-        news, pairs, use_llm=s["use_llm"], max_calls=s["max_calls"])
+        news, pairs, use_llm=s["use_llm"], max_calls=s["max_calls"],
+        progress=lambda done, total: h.status(
+            f"Scoring sentiment... {done}/{total}"))
     nonzero = sum(1 for v in score_map.values() if abs(v) > 1e-9)
+    by_source = {}
+    for r in sent_rows:
+        by_source[r["source"]] = by_source.get(r["source"], 0) + 1
     h.log(f"  got {len(score_map):,} scores back, {nonzero:,} of them "
-          f"not zero\n")
+          f"not zero\n"
+          f"  sources: " + ", ".join(f"{k} {v:,}" for k, v in
+                                     sorted(by_source.items())) + "\n")
 
     # feature 7 goes in, then the split gets redone off the same dates.
     # splitting does not depend on sentiment, so this lands in exactly
@@ -222,7 +229,9 @@ def run(prices, news, settings, hooks=None, feat=None):
     for f in flags:
         h.log(f"  !! {f}\n")
 
-    verdict = make_verdict(rows, flags, s["use_llm"])
+    # cached scores count too: the LLM box can be off and the
+    # sentiment feature still filled from sentiment_cache.json
+    verdict = make_verdict(rows, flags, nonzero > 0)
     h.log(f"\n  {verdict}\n")
     h.comparison(rows, verdict)
     out["comparison"] = rows
@@ -342,8 +351,9 @@ def make_verdict(rows, flags, used_llm):
 
     diff = (with_s["direction"] - without_s["direction"]) * 100
     if not used_llm:
-        tail = (" The LLM was off for this run, so the sentiment feature was "
-                "0.0 everywhere and the two network rows should match. Run it "
+        tail = (" No sentiment scores were available for this run (LLM off "
+                "and nothing cached), so the sentiment feature was 0.0 "
+                "everywhere and the two network rows should match. Run it "
                 "again with the LLM on for the real ablation.")
     elif abs(diff) < 0.3:
         tail = (f" Adding the sentiment feature moved direction accuracy by "

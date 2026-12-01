@@ -1,0 +1,518 @@
+{
+ "AAPL|2019-06-24": {
+  "digest": "bfdbe164a3434006",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Neutral corporate updates lacking strong positive or negative near-term catalysts.",
+  "score": 0.0
+ },
+ "AAPL|2019-11-12": {
+  "digest": "956911e6c77e7504",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Leadership stability and expanded buybacks signal strong positive momentum.",
+  "score": 0.8
+ },
+ "AAPL|2020-04-01": {
+  "digest": "82b1fbe50d98f4bb",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Negative earnings miss, supplier strike, and regulatory inquiry headlines.",
+  "score": -0.9
+ },
+ "AAPL|2021-05-21": {
+  "digest": "f60494e8ad3e7138",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Routine regulatory filings have neutral sentiment for near-term outlook.",
+  "score": 0.0
+ },
+ "AAPL|2022-01-20": {
+  "digest": "1d4323362aa6eb67",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Routine corporate updates indicate stable business operations and engagement.",
+  "score": 0.1
+ },
+ "AAPL|2022-12-21": {
+  "digest": "bb19024996c6928c",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Asset write-down and product recall indicate severe negative business impacts.",
+  "score": -1.0
+ },
+ "AAPL|2023-10-02": {
+  "digest": "1d36aedcfe58460a",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "All headlines report exceptionally positive operational and financial milestones.",
+  "score": 0.9
+ },
+ "AAPL|2024-10-09": {
+  "digest": "cdb39081e9912549",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Strong dividend growth and rapid product sell-out indicate positive momentum.",
+  "score": 0.9
+ },
+ "AMZN|2022-07-19": {
+  "digest": "901c7ba851424216",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Standard corporate updates with neutral near-term financial impact.",
+  "score": 0.0
+ },
+ "AMZN|2022-10-12": {
+  "digest": "72d5a280d7333aca",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Missing earnings and sliding shares indicate a negative near-term outlook.",
+  "score": -0.8
+ },
+ "AMZN|2023-07-03": {
+  "digest": "e9f2da50f031fad1",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Positive announcements regarding buybacks, patent settlement, and revenue beats.",
+  "score": 0.9
+ },
+ "AMZN|2024-09-12": {
+  "digest": "6cd6763e01eb3e95",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Standard administrative filings and scheduled calls carry neutral market sentiment.",
+  "score": 0.0
+ },
+ "BAC|2022-07-22": {
+  "digest": "fcb3fe56b8bb0c7e",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Positive announcements regarding buyback, favorable settlement, and leadership.",
+  "score": 0.8
+ },
+ "BAC|2022-08-17": {
+  "digest": "f294e9acea248818",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Expanded buyback program indicates strong financial confidence and shareholder value.",
+  "score": 0.8
+ },
+ "BA|2022-07-21": {
+  "digest": "580f35d2217ac197",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Standard corporate policy update, neutral impact on near-term outlook.",
+  "score": 0.1
+ },
+ "BA|2024-02-12": {
+  "digest": "b48f102763f163cb",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "High demand for the new product indicates strong near-term sales.",
+  "score": 0.8
+ },
+ "CAT|2025-12-01": {
+  "digest": "7f6a008052094b94",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Strong product demand and dividend growth indicate positive near-term outlook.",
+  "score": 0.9
+ },
+ "CVX|2020-07-20": {
+  "digest": "4b0cab7210cecab5",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Headlines report product defects, guidance cuts, and legal action.",
+  "score": -1.0
+ },
+ "CVX|2022-03-15": {
+  "digest": "82a3f72693eabb30",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Leadership changes suggest stability and forward planning for operations.",
+  "score": 0.2
+ },
+ "CVX|2023-03-24": {
+  "digest": "b3f5a47df06a0858",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Asset write-down and softer demand warn of negative near-term outlook.",
+  "score": -0.9
+ },
+ "CVX|2025-12-01": {
+  "digest": "cca4f7d26600a6b5",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Missed earnings, ongoing supplier strike, and regulatory billing inquiry.",
+  "score": -1.0
+ },
+ "DIS|2019-07-11": {
+  "digest": "7f33e9e269d575c5",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Delays and component shortages indicate negative near-term operational challenges.",
+  "score": -0.6
+ },
+ "DIS|2020-07-15": {
+  "digest": "165924dae30f004e",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Relocating an office is a neutral operational event with no clear sentiment.",
+  "score": 0.0
+ },
+ "DIS|2021-01-19": {
+  "digest": "ab166722d0439de1",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Neutral announcement of an upcoming earnings call with no directional sentiment.",
+  "score": 0.0
+ },
+ "GOOGL|2020-07-29": {
+  "digest": "2606e90e0f313f6b",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Neutral announcements regarding routine corporate events and presentations.",
+  "score": 0.0
+ },
+ "GOOGL|2022-11-16": {
+  "digest": "dee3e105c3d3efb2",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Board director resignations signal internal instability and uncertainty.",
+  "score": -0.6
+ },
+ "GOOGL|2023-06-06": {
+  "digest": "ca1a72eb0f88c987",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Positive supply agreement, dividend increase, and new leadership appointments.",
+  "score": 0.8
+ },
+ "GOOGL|2024-01-11": {
+  "digest": "e949e45c8cb6e4f4",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Board resignations and class action lawsuits indicate severe negative sentiment.",
+  "score": -0.8
+ },
+ "GOOGL|2024-10-09": {
+  "digest": "6d444cd6f760a8c3",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Neutral analyst initiation and standard earnings announcement.",
+  "score": 0.0
+ },
+ "GOOGL|2025-05-22": {
+  "digest": "864bc9d10fffe57a",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Appointing a new COO signals stable leadership and operational strength.",
+  "score": 0.5
+ },
+ "JNJ|2019-12-17": {
+  "digest": "ff0a0614e9195417",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Standard corporate updates carry no clear positive or negative sentiment.",
+  "score": 0.0
+ },
+ "JNJ|2022-06-28": {
+  "digest": "9f7341d8f7cafc32",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Leadership appointment is a positive operational development.",
+  "score": 0.5
+ },
+ "JNJ|2022-09-15": {
+  "digest": "e9786cd90d793998",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Strong revenue beat, raised outlook, and favorable patent settlement.",
+  "score": 0.9
+ },
+ "JPM|2020-11-27": {
+  "digest": "97ea702d1c59ac86",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Headlines report write-downs, strikes, and lawsuits, signaling negative outlook.",
+  "score": -0.8
+ },
+ "JPM|2023-08-03": {
+  "digest": "cabc240aa626e0f2",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Strong positive news on contracts, dividends, and revenue beats.",
+  "score": 0.9
+ },
+ "JPM|2024-05-21": {
+  "digest": "04fb66ad6ecf3f74",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Consistent dividend increases signal strong financial health and positive outlook.",
+  "score": 0.8
+ },
+ "KO|2019-11-08": {
+  "digest": "e5425ff4b1ff0c46",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Board resignations and product recalls signal severe negative near-term impacts.",
+  "score": -1.0
+ },
+ "KO|2020-10-30": {
+  "digest": "94662ba9ab2b193b",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Appointing a new COO is generally positive for leadership stability.",
+  "score": 0.6
+ },
+ "KO|2022-10-03": {
+  "digest": "f4e05b24b761d2e7",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Lowering guidance indicates negative near-term financial performance expectations.",
+  "score": -0.8
+ },
+ "KO|2022-10-17": {
+  "digest": "2c25a4d579649154",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Operational updates with neutral impact on near-term stock outlook.",
+  "score": 0.0
+ },
+ "KO|2023-07-20": {
+  "digest": "a863a2a7495392b9",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Standard corporate updates and neutral analyst initiation lack directional sentiment.",
+  "score": 0.0
+ },
+ "KO|2024-10-03": {
+  "digest": "1c120e3bfcb55045",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Standard corporate updates have a neutral impact on near-term outlook.",
+  "score": 0.0
+ },
+ "KO|2024-12-04": {
+  "digest": "1c120e3bfcb55045",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Standard corporate updates have a neutral impact on near-term outlook.",
+  "score": 0.0
+ },
+ "MCD|2019-09-06": {
+  "digest": "b0f79324d31872f0",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Neutral announcement of an upcoming earnings call with no directional sentiment.",
+  "score": 0.0
+ },
+ "MCD|2020-06-04": {
+  "digest": "461b542598be2e29",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Headlines indicate strong financial actions, early production, and high demand.",
+  "score": 0.9
+ },
+ "MCD|2023-04-14": {
+  "digest": "e17b168e6ce6c22d",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Positive revenue beat and favorable patent settlement drive strong sentiment.",
+  "score": 0.8
+ },
+ "MSFT|2019-11-13": {
+  "digest": "835c31145964f53c",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Debt refinancing is a neutral corporate financial housekeeping event.",
+  "score": 0.0
+ },
+ "MSFT|2021-04-09": {
+  "digest": "82ed36f44b5f80aa",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Strong positive news on buybacks, sales, and new contracts.",
+  "score": 0.9
+ },
+ "MSFT|2023-06-01": {
+  "digest": "90cc9c326dd155c6",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Headlines indicate regulatory inquiry, write-down, and softening demand.",
+  "score": -0.9
+ },
+ "MSFT|2023-12-15": {
+  "digest": "c7557481fb31533f",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Three severely negative headlines indicating poor earnings, lawsuits, and asset write-downs.",
+  "score": -1.0
+ },
+ "MSFT|2025-08-27": {
+  "digest": "97011a3429a4d8b3",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Both headlines report negative financial events lowering near-term outlook.",
+  "score": -1.0
+ },
+ "MSFT|2025-09-17": {
+  "digest": "cb32f392dc4ef172",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Warning of softer demand indicates negative near-term outlook.",
+  "score": -0.8
+ },
+ "NVDA|2019-06-21": {
+  "digest": "32f8e1ab42601d08",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Standard administrative updates carry neutral near-term financial impact.",
+  "score": 0.0
+ },
+ "NVDA|2021-12-23": {
+  "digest": "a2cf0f3b14c01178",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Soft demand warning indicates negative near-term outlook.",
+  "score": -0.8
+ },
+ "NVDA|2022-01-25": {
+  "digest": "bb05bd3b7cc2d8f5",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Standard corporate updates and neutral analyst initiation balance each other.",
+  "score": 0.0
+ },
+ "NVDA|2024-01-11": {
+  "digest": "244bc15daeadd381",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Standard corporate updates carry neutral near-term sentiment.",
+  "score": 0.0
+ },
+ "NVDA|2024-06-26": {
+  "digest": "048d08761dc1fbe5",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Strong revenue beat, new leadership, and major supply agreement.",
+  "score": 0.9
+ },
+ "PFE|2019-10-01": {
+  "digest": "73a32bf92c3ff3b9",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Filing a routine annual report is neutral for sentiment.",
+  "score": 0.0
+ },
+ "PFE|2021-09-15": {
+  "digest": "5ba3486fd619f245",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "A supplier strike lasting three weeks negatively impacts operations.",
+  "score": -0.6
+ },
+ "PFE|2022-01-20": {
+  "digest": "44fe6c9d27c4a915",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Warning of softer demand indicates negative near-term outlook.",
+  "score": -0.8
+ },
+ "PFE|2022-09-27": {
+  "digest": "6c2767011046773f",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Cutting guidance indicates a negative near-term financial outlook.",
+  "score": -0.8
+ },
+ "PFE|2022-11-03": {
+  "digest": "53dbc6f0118b1349",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "All headlines report negative earnings, delays, and product recalls.",
+  "score": -1.0
+ },
+ "PFE|2025-12-01": {
+  "digest": "325f0f01c582bd21",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Strong leadership, earnings beat, and buyback program indicate positive outlook.",
+  "score": 0.8
+ },
+ "PG|2020-10-29": {
+  "digest": "c1c0a584c9fe1a34",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Leadership changes in investor relations are generally neutral for near-term outlook.",
+  "score": 0.0
+ },
+ "PG|2020-11-04": {
+  "digest": "c1c0a584c9fe1a34",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Routine corporate leadership appointment has no clear near-term market impact.",
+  "score": 0.0
+ },
+ "PG|2025-12-01": {
+  "digest": "210a10796478d684",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Routine corporate updates indicating neither positive nor negative sentiment.",
+  "score": 0.0
+ },
+ "UNH|2019-12-04": {
+  "digest": "c26ff85f83ef5452",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Positive upgrades and strong product sales indicate favorable outlook.",
+  "score": 0.9
+ },
+ "UNH|2020-08-24": {
+  "digest": "25e0e1b3bc5dde33",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Positive financial growth and operational efficiency signal strong near-term outlook.",
+  "score": 0.9
+ },
+ "UNH|2021-01-28": {
+  "digest": "0c2b8c36be550e2b",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Asset writedown and softer demand signal negative near-term outlook.",
+  "score": -0.8
+ },
+ "UNH|2024-09-10": {
+  "digest": "80db65ba6374a806",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Standard corporate updates and neutral analyst coverage lack directional momentum.",
+  "score": 0.0
+ },
+ "UNH|2025-05-06": {
+  "digest": "b78ff12d11f440ec",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Both headlines report negative developments signaling a poor near-term outlook.",
+  "score": -1.0
+ },
+ "UNH|2025-07-09": {
+  "digest": "a734773af933d8e0",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Expanded buyback program signals strong financial confidence and shareholder value.",
+  "score": 0.8
+ },
+ "UNH|2025-09-17": {
+  "digest": "91aadefe34f3b385",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Regulatory inquiry into billing practices indicates negative near-term risk.",
+  "score": -0.8
+ },
+ "V|2020-01-29": {
+  "digest": "6bba153bc1101ff9",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Expanded buyback program signals strong financial health and confidence.",
+  "score": 0.8
+ },
+ "V|2020-11-04": {
+  "digest": "1df17e1bfb31ede6",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Directors resigning, product recalls, and strikes indicate severe operational trouble.",
+  "score": -0.9
+ },
+ "V|2022-08-01": {
+  "digest": "1abb4b1562352e75",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Warning of softer demand in core market indicates negative near-term outlook.",
+  "score": -0.7
+ },
+ "V|2024-06-24": {
+  "digest": "ee61b62aba9aeff4",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Standard corporate updates carry neutral near-term sentiment.",
+  "score": 0.0
+ },
+ "V|2025-12-01": {
+  "digest": "96d19ec817d02fd3",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Positive upgrades, raised outlook, and revenue beats indicate strong momentum.",
+  "score": 0.9
+ },
+ "WMT|2020-07-31": {
+  "digest": "55c017de1b59ea78",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "A hold rating is neutral, neither positive nor negative.",
+  "score": 0.0
+ },
+ "WMT|2023-05-09": {
+  "digest": "149c2c6338338e4a",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Positive operational milestones, analyst upgrades, and strong leadership appointments.",
+  "score": 0.8
+ },
+ "WMT|2023-09-20": {
+  "digest": "d947ff130cd2a636",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Neutral administrative news with no clear impact on stock outlook.",
+  "score": 0.0
+ },
+ "WMT|2025-09-18": {
+  "digest": "32d6166f54cba6fd",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Expanded buyback and raised outlook signal strong positive momentum.",
+  "score": 0.9
+ },
+ "WMT|2025-12-01": {
+  "digest": "bb3a9892ebcb3ba3",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Beating revenue estimates indicates strong positive financial performance.",
+  "score": 0.8
+ },
+ "XOM|2021-05-11": {
+  "digest": "65268bb4ad9653d0",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Expanded buyback and favorable settlement indicate positive near-term outlook.",
+  "score": 0.8
+ },
+ "XOM|2022-12-27": {
+  "digest": "fb3b934be868b286",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Headlines are neutral, routine corporate updates without directional sentiment.",
+  "score": 0.0
+ },
+ "XOM|2025-04-23": {
+  "digest": "b6bf42aae716f4d0",
+  "model": "gemini-3.5-flash-lite",
+  "reason": "Recall of flagship product due to defects indicates negative impact.",
+  "score": -0.8
+ }
+}

@@ -8,10 +8,10 @@ network, comparison table) plus the whole GUI. My partner is doing
 stages 6 to 9 (sentiment, ranking and allocation, hooking up the
 Assignment 1 planner, the explainer).
 
-The GUI calls the four functions below and nothing else. Right now they
-are stubs that return something sane so the app runs end to end today.
-When my partner's real code lands, they replace the bodies and keep the
-signatures, and the GUI does not change at all.
+The GUI calls the four functions below and nothing else. The LLM work
+lives in sentiment.py and explain.py (both talk to Gemini through
+llm_client.py); the functions here just forward to them, so the GUI
+does not change at all.
 
 If you are my partner reading this: the contract is the docstrings. The
 return shapes matter, the function names matter, and the two rules
@@ -106,36 +106,10 @@ def score_sentiment(headlines, pairs, use_llm=True, api_key=None,
     so point an OpenAI client at that base_url with the Gemini key and
     one provider swap is one line.
     """
-    key = api_key or os.environ.get("GEMINI_API_KEY")
-    live = bool(use_llm and key)
-
-    score_map = {}
-    rows = []
-
-    for ticker, date_str in pairs:
-        # STUB. The real version filters headlines, builds the prompt,
-        # calls Gemini, parses the JSON and clamps. Until then everything
-        # is neutral, which is exactly what offline mode has to do anyway.
-        n = 0
-        if headlines is not None and len(headlines) > 0:
-            before = headlines[(headlines["ticker"] == ticker) &
-                               (headlines["date"] < date_str)]
-            n = int(len(before))
-
-        score_map[(ticker, date_str)] = 0.0
-        rows.append({
-            "ticker": ticker,
-            "date": date_str,
-            "score": 0.0,
-            "reason": "offline" if not live else "stub, not wired up yet",
-            "n_headlines": n,
-            "source": "offline",
-        })
-
-    if progress is not None:
-        progress(len(pairs), len(pairs))
-
-    return score_map, rows
+    import sentiment
+    return sentiment.score_all(headlines, pairs, use_llm=use_llm,
+                               api_key=api_key, max_calls=max_calls,
+                               cache_path=cache_path, progress=progress)
 
 
 # ==========================================================================
@@ -315,36 +289,5 @@ def explain_plan(context, use_llm=True, api_key=None):
     stage is marked optional in the assignment, so a clean offline
     version is a perfectly good submission on its own.
     """
-    key = api_key or os.environ.get("GEMINI_API_KEY")
-    live = bool(use_llm and key)
-
-    picks = context.get("picks", [])
-    names = ", ".join(f"{p['shares']} {p['ticker']}" for p in picks) or "nothing"
-    n_trades = len(context.get("trades", []))
-
-    prompt = (
-        "(LLM is off, so this is the offline summary. The real version "
-        "sends the block below and asks for a short paragraph.)\n\n"
-        f"As of: {context.get('as_of', '-')}\n"
-        f"Cash: ${context.get('cash', 0):,.2f}\n"
-        f"Fee per trade: ${context.get('fee', 0):,.2f}\n"
-        f"Picks: {names}\n"
-        f"Trades: {n_trades}\n"
-        f"Total fees: ${context.get('total_fee', 0):,.2f}\n"
-        f"Model: {context.get('model_note', '-')}\n"
-    )
-
-    paragraph = (
-        f"As of {context.get('as_of', '-')}, the plan puts "
-        f"${context.get('cash', 0):,.2f} into {len(picks)} positions: {names}. "
-        f"Getting there takes {n_trades} trades at "
-        f"${context.get('fee', 0):,.2f} each, "
-        f"${context.get('total_fee', 0):,.2f} in fees total. "
-        f"{context.get('model_note', '')}"
-    ).strip()
-
-    if live:
-        paragraph += ("\n\n[The explainer is still a stub. The key is set, "
-                      "so this is where the Gemini paragraph will go.]")
-
-    return paragraph, prompt
+    import explain
+    return explain.explain(context, use_llm=use_llm, api_key=api_key)
